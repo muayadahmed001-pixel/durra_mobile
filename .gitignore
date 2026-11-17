@@ -49,3 +49,7 @@ app.*.map.json
 *.jks
 *.keystore
 **/android/.gradle
+
+# Binary archives
+*.zip
+*.tar.gz
