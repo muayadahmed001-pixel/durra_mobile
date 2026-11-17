@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "385054469641",
+    "firebase_url": "https://flutter-shop-6b1ea-default-rtdb.firebaseio.com",
+    "project_id": "flutter-shop-6b1ea",
+    "storage_bucket": "flutter-shop-6b1ea.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:385054469641:android:898dc7a6132564d51852d8",
+        "android_client_info": {
+          "package_name": "com.durraabhar.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "385054469641-c4vrchgbf6g2k5c0782bit9ionn7u4m9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.durraabhar.app",
+            "certificate_hash": "0788d61c4eb062acb267bc94b46aa19f2ff2ed38"
+          }
+        },
+        {
+          "client_id": "385054469641-4fvcq19a8t28ahm1i6al5sdl8n0n609u.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCdBXFYpIAeNZbsOHKLTZFyWFVuJ8FkMQk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "385054469641-4fvcq19a8t28ahm1i6al5sdl8n0n609u.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

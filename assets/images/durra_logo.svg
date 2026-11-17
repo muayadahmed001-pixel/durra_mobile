@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" width="640" height="160">
+  <defs>
+    <linearGradient id="logoBgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#061224"/>
+      <stop offset="100%" stop-color="#0B2B54"/>
+    </linearGradient>
+
+    <linearGradient id="logoGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF3C4"/>
+      <stop offset="35%" stop-color="#FFD666"/>
+      <stop offset="70%" stop-color="#FAAD14"/>
+      <stop offset="100%" stop-color="#D48806"/>
+    </linearGradient>
+
+    <radialGradient id="logoPearl" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="40%" stop-color="#F0F7FF"/>
+      <stop offset="75%" stop-color="#BAE0FD"/>
+      <stop offset="100%" stop-color="#1890FF"/>
+    </radialGradient>
+
+    <filter id="logoGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Left Icon Emblem Group -->
+  <g transform="translate(18, 12)">
+    <!-- Squircle Frame -->
+    <rect x="0" y="0" width="136" height="136" rx="34" fill="url(#logoBgGrad)" stroke="url(#logoGold)" stroke-width="2"/>
+
+    <!-- Mini Laurel Left & Right -->
+    <path d="M 28,68 C 18,52 24,36 34,26" fill="none" stroke="url(#logoGold)" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M 108,68 C 118,52 112,36 102,26" fill="none" stroke="url(#logoGold)" stroke-width="2.5" stroke-linecap="round"/>
+
+    <!-- Mini Cart Basket -->
+    <path d="M 38,72 L 44,98 C 45,103 49,107 55,107 L 81,107 C 87,107 91,103 92,98 L 98,72 Z" 
+          fill="#0A2242" stroke="url(#logoGold)" stroke-width="2.5"/>
+    <line x1="52" y1="73" x2="56" y2="105" stroke="url(#logoGold)" stroke-width="1.8"/>
+    <line x1="68" y1="73" x2="68" y2="105" stroke="url(#logoGold)" stroke-width="1.8"/>
+    <line x1="84" y1="73" x2="80" y2="105" stroke="url(#logoGold)" stroke-width="1.8"/>
+    <circle cx="56" cy="115" r="5" fill="url(#logoGold)"/>
+    <circle cx="80" cy="115" r="5" fill="url(#logoGold)"/>
+
+    <!-- Pearl in the Emblem -->
+    <circle cx="68" cy="54" r="22" fill="url(#logoPearl)" filter="url(#logoGlow)"/>
+    <circle cx="62" cy="46" r="3.5" fill="#FFFFFF"/>
+    <!-- Top Sparkle -->
+    <path d="M 68,22 Q 68,28 73,28 Q 68,28 68,34 Q 68,28 63,28 Q 68,28 68,22 Z" fill="url(#logoGold)"/>
+  </g>
+
+  <!-- Typography: Brand Name in Arabic & English -->
+  <g transform="translate(180, 20)">
+    <!-- Main Title: دُرّة ماركت -->
+    <text x="0" y="52" 
+          font-family="'Cairo', 'Segoe UI', 'Tahoma', 'Arial', sans-serif" 
+          font-size="44" 
+          font-weight="900" 
+          fill="#0F172A" 
+          letter-spacing="0.5">
+      دُرّة ماركت
+    </text>
+
+    <!-- Subtitle: أسواق ومخابز دُرّة المركزية -->
+    <text x="0" y="86" 
+          font-family="'Cairo', 'Segoe UI', 'Tahoma', 'Arial', sans-serif" 
+          font-size="19" 
+          font-weight="700" 
+          fill="#0284C7">
+      أسواق ومخابز دُرّة المركزية
+    </text>
+
+    <!-- English Badge -->
+    <rect x="0" y="100" width="220" height="24" rx="12" fill="url(#logoGold)"/>
+    <text x="110" y="116" 
+          font-family="'Cairo', 'Segoe UI', sans-serif" 
+          font-size="11" 
+          font-weight="800" 
+          text-anchor="middle" 
+          fill="#061224" 
+          letter-spacing="1.5">
+      DURRA PRIME MARKET
+    </text>
+
+    <!-- Delivery Promise -->
+    <text x="235" y="117" 
+          font-family="'Cairo', 'Segoe UI', sans-serif" 
+          font-size="12" 
+          font-weight="600" 
+          fill="#64748B">
+      توصيل فائق السرعة خلال 30 دقيقة • طازج يومياً
+    </text>
+  </g>
+</svg>
