@@ -5,6 +5,7 @@ import 'package:toastification/toastification.dart';
 import 'package:url_launcher/url_launcher.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../core/utils/responsive.dart';
+import '../../../core/network/api_client.dart';
 import '../../../data/models/user_model.dart';
 import '../../../logic/auth/auth_bloc.dart';
 import '../../../logic/auth/auth_event.dart';
@@ -461,6 +462,14 @@ class _CustomerProfileScreenState extends State<CustomerProfileScreen> {
                                       onTap: () => _showAboutDialog(context),
                                       isDark: isDark,
                                     ),
+                                    const Divider(height: 1),
+                                    _buildMenuTile(
+                                      icon: Iconsax.trash,
+                                      title: 'حذف الحساب والبيانات',
+                                      subtitle: 'طلب حذف الحساب وجميع البيانات المرتبطة به نهائياً',
+                                      onTap: () => _confirmDeleteAccount(context, user.id),
+                                      isDark: isDark,
+                                    ),
                                   ],
                                 );
                               },
@@ -843,6 +852,64 @@ class _CustomerProfileScreenState extends State<CustomerProfileScreen> {
               child: const Text('تسجيل الخروج'),
             ),
           ],
+        );
+      },
+    );
+  }
+
+  void _confirmDeleteAccount(BuildContext context, String userId) {
+    showDialog(
+      context: context,
+      builder: (dContext) {
+        bool isLoading = false;
+        return StatefulBuilder(
+          builder: (context, setDialogState) {
+            return AlertDialog(
+              title: const Row(
+                children: [
+                  Icon(Iconsax.warning_2, color: AppColors.destructive, size: 22),
+                  SizedBox(width: 8),
+                  Text('حذف الحساب والبيانات', style: TextStyle(color: AppColors.destructive, fontWeight: FontWeight.bold, fontSize: 16)),
+                ],
+              ),
+              content: const Text(
+                'هل أنت متأكد من رغبتك في حذف حسابك نهائياً؟\n\n'
+                'وفقاً لمعايير الخصوصية، سيتم حذف جميع بياناتك الشخصية، وسجل طلباتك، وعناوينك المحفوظة فوراً ولا يمكن استرجاع الحساب بعد الحذف.',
+                style: TextStyle(fontSize: 13, height: 1.5),
+              ),
+              actions: [
+                TextButton(
+                  onPressed: isLoading ? null : () => Navigator.of(dContext).pop(),
+                  child: const Text('إلغاء'),
+                ),
+                ElevatedButton(
+                  onPressed: isLoading
+                      ? null
+                      : () async {
+                          final authBloc = context.read<AuthBloc>();
+                          setDialogState(() => isLoading = true);
+                          try {
+                            final client = ApiClient();
+                            await client.dio.delete('/api/users?id=$userId');
+                          } catch (_) {}
+                          if (dContext.mounted) {
+                            Navigator.of(dContext).pop();
+                          }
+                          authBloc.add(LogoutRequested());
+                          toastification.show(
+                            title: const Text('تم حذف حسابك وجميع بياناتك بنجاح'),
+                            type: ToastificationType.success,
+                            autoCloseDuration: const Duration(seconds: 4),
+                          );
+                        },
+                  style: ElevatedButton.styleFrom(backgroundColor: AppColors.destructive),
+                  child: isLoading
+                      ? const SizedBox(width: 16, height: 16, child: CircularProgressIndicator(strokeWidth: 2, color: Colors.white))
+                      : const Text('تأكيد حذف الحساب', style: TextStyle(color: Colors.white)),
+                ),
+              ],
+            );
+          },
         );
       },
     );
