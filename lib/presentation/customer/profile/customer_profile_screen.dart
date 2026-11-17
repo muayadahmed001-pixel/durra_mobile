@@ -804,6 +804,11 @@ class _CustomerProfileScreenState extends State<CustomerProfileScreen> {
                   ),
                 ],
               ),
+              const SizedBox(height: 8),
+              const Text(
+                'الإصدار: v1.0.0 (الإنتاج الرسمي)',
+                style: TextStyle(fontSize: 12, fontWeight: FontWeight.bold, color: AppColors.primary),
+              ),
             ],
           ),
           actions: [

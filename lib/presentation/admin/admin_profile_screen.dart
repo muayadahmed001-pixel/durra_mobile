@@ -322,7 +322,7 @@ class AdminProfileScreen extends StatelessWidget {
               _buildTile(
                 icon: Iconsax.info_circle,
                 title: 'عن النظام والإصدار',
-                subtitle: 'درة أبحر v3.1.0 • بيئة الإنتاج السحابية',
+                subtitle: 'درة أبحر v1.0.0 • بيئة الإنتاج',
                 onTap: () => _showAboutDialog(context),
                 isDark: isDark,
               ),
@@ -435,7 +435,7 @@ class AdminProfileScreen extends StatelessWidget {
           children: [
             Text('سوبرماركت ومخبز درة أبحر — النظام السحابي الموحد للإدارة والتوصيل والمخزون.', style: TextStyle(fontSize: 13, height: 1.5)),
             SizedBox(height: 12),
-            Text('الإصدار: v3.1.0 الإنتاجي', style: TextStyle(fontSize: 12, fontWeight: FontWeight.bold, color: AppColors.primary)),
+            Text('الإصدار: v1.0.0 (رسمي)', style: TextStyle(fontSize: 12, fontWeight: FontWeight.bold, color: AppColors.primary)),
             Text('الفرع: أبحر الشمالية، جدة', style: TextStyle(fontSize: 12)),
           ],
         ),

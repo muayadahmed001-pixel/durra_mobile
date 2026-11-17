@@ -145,7 +145,7 @@ class StaffProfileScreen extends StatelessWidget {
               _buildTile(
                 icon: Iconsax.info_circle,
                 title: 'عن تطبيق الكادر والموظفين',
-                subtitle: 'درة أبحر v3.1.0 • محطة المعالجة والتحضير',
+                subtitle: 'درة أبحر v1.0.0 • محطة المعالجة والتحضير',
                 onTap: () => _showAboutDialog(context),
                 isDark: isDark,
               ),
@@ -258,7 +258,7 @@ class StaffProfileScreen extends StatelessWidget {
           children: [
             Text('تطبيق موظفي درة أبحر لمتابعة وتجهيز وتحضير الطلبات وإسناد المندوبين.', style: TextStyle(fontSize: 13, height: 1.5)),
             SizedBox(height: 12),
-            Text('الإصدار: v3.1.0 • نظام الموظف', style: TextStyle(fontSize: 12, fontWeight: FontWeight.bold, color: AppColors.primary)),
+            Text('الإصدار: v1.0.0 (رسمي) • نظام الموظف', style: TextStyle(fontSize: 12, fontWeight: FontWeight.bold, color: AppColors.primary)),
           ],
         ),
         actions: [

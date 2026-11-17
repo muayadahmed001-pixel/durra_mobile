@@ -168,7 +168,7 @@ class DriverProfileScreen extends StatelessWidget {
               _buildTile(
                 icon: Iconsax.info_circle,
                 title: 'عن تطبيق الكابتن',
-                subtitle: 'درة أبحر v3.1.0 • نظام المندوب الميداني',
+                subtitle: 'درة أبحر v1.0.0 • تطبيق المندوب الميداني',
                 onTap: () => _showAboutDialog(context),
                 isDark: isDark,
               ),
@@ -281,7 +281,7 @@ class DriverProfileScreen extends StatelessWidget {
           children: [
             Text('تطبيق المندوب الميداني لتوصيل طلبات سوبرماركت ومخبز درة أبحر بأعلى سرعة وجودة.', style: TextStyle(fontSize: 13, height: 1.5)),
             SizedBox(height: 12),
-            Text('الإصدار: v3.1.0 • نظام المندوب', style: TextStyle(fontSize: 12, fontWeight: FontWeight.bold, color: AppColors.primary)),
+            Text('الإصدار: v1.0.0 (رسمي) • تطبيق المندوب', style: TextStyle(fontSize: 12, fontWeight: FontWeight.bold, color: AppColors.primary)),
           ],
         ),
         actions: [
