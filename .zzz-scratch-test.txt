@@ -1,0 +1,1 @@
+scratch-write-permission-test — this file will be deleted immediately
